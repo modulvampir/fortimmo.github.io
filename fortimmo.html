@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Fortimmo - Accueil</title>
+    <link href="fortimmo.css" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="banniere">
+    <a href="fortimmo.html" class="logo-link">
+        <img class="logo" src="images/fortimmo.png" alt="Logo Fortimmo">
+    </a>
+
+    <nav class="nav-center">
+        <ul>
+            <li><a href="Entreprise.html">Notre Entreprise</a></li>
+            <li><a href="Acheter.html">Acheter</a></li>
+            <li><a href="Nos Agences.html">Nos Agences</a></li>
+            <li><a href="Contact.html">Nous contacter</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="estimation-box">
+
+    <!-- IMAGE CENTRÉE + TEXTE -->
+    <div class="hero-image">
+        <img src="images/Apollo_29_-_Island_-_Fortnite.webp" alt="Carte Fortimmo">
+        <div class="hero-text">
+            <h2>Trouvez votre bien grâce à <span>Fortimmo</span></h2>
+        </div>
+    </div>
+
+    <!-- SELECT -->
+    <div class="Lieu">
+        <select name="Ville" id="city-select" onchange="redirectPage()">
+            <option value="">Veuillez choisir un lieu</option>
+            <option value="AP6/AppartementPlage/sweaty.html">Sweaty Sands</option>
+            <option value="AP6/MaisonCampagne/frenzy.html">Frenzy Farm</option>
+            <option value="AP6/MaisonPauvre/campagne.html">Campagne</option>
+            <option value="AP6/MaisonBudget/phare.html">Phare</option>
+            <option value="AP6/VillaLuxe/doggpound.html">DOGGPOUND</option>
+        </select>
+    </div>
+
+</div>
+
+
+<script>
+function redirectPage() {
+    let select = document.getElementById("city-select");
+    let page = select.value;
+    if (page !== "") {
+        window.location.href = page;
+    }
+}
+</script>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h3>Nos agences</h3>
+            <ul>
+                <li>Pleasant Park</li>
+                <li>Retail Row</li>
+                <li>Lazy Lake</li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Contact</h3>
+            <ul>
+                <li>📍 12 rue de l’Immobilier</li>
+                <li>📞 01 23 45 67 89</li>
+                <li>✉️ contact@fortimmo.fr</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Fortimmo — Tous droits réservés</p>
+    </div>
+
+</footer>
+</body>
+</html>
